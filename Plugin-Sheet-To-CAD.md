@@ -32,3 +32,62 @@ Para desenhar no arquivo CAD, foram utilizadas as bibliotecas _**accoremgd**_, _
 
 ## RESULTADOS E DISCUSSÃO
 
+Para executar o plugin, é necessário executar o comando _**netload**_ dentro do software Autodesk AutoCAD e selecionar a biblioteca do plugin desenvolvido. Na sequência, ainda no software Autodesk AutoCAD, digitar o comando _**exceltoautocad**_ para iniciar sua execução. O usuário é então apresentado a uma tela inicial pra inserir os dados preliminares para poder inserir o desenho, conforme a figura 2 demonstra, indicando o caminho do arquivo, escolher o ponto de inserção e preencher os dados gerais: tensão fase-fase, alimentação e eletroduto da alimentação.
+
+Figura 02 - Formulário inicial
+
+![image](https://github.com/gustavohsz/PI3-AutoCAD/assets/95059305/3f55fb93-06bc-4d4a-ab8d-75e7ff764342)
+
+Caso o usuário tente pular algum passo ou coloque alguma informação tratada como errônea pelo programa, ele será apresentado para uma mensagem de aviso e com o campo incorreto sendo destacado, conforme a figura 3 demonstra.
+
+Figura 03 - Demonstração mensagem de erro.
+
+![image](https://github.com/gustavohsz/PI3-AutoCAD/assets/95059305/44a10466-4520-493b-9a36-04693791a483)
+
+Após preenchido o formulário inicial, o usuário pode inserir o desenho no espaço de modelagem, caso nenhum erro ocorra, o desenho é inserido, conforme 
+demonstra a figura 4.
+
+Figura 04 - Esquema unifilar desenhado pelo plugin
+
+![image](https://github.com/gustavohsz/PI3-AutoCAD/assets/95059305/650b9d52-a11f-4b67-898f-179a295a0511)
+
+Na figura 5, é possível observar o esquema unifilar modelo utilizado para esse projeto, contendo todas as indicações e posições de elementos, além de dados técnicos pertinentes de acordo com as informações contidas no quadro de cargas.
+
+Figura 05 - Esquema unifilar modelo.
+
+![image](https://github.com/gustavohsz/PI3-AutoCAD/assets/95059305/2a2cbcc4-6b9c-4cab-8bbb-4f1daeccca87)
+
+Além dessas opções, o usuário também conta com algumas opções de personalização disponível, sendo elas, escala, nome das layers, tipo de texto e tamanho da fonte. Para poder configurar o desenho o usuário deve digitar o comando configetc, onde será apresentado a um novo formulário, conforme demonstra a figura 06.
+
+FigurA 06 - Janela de configurações
+
+![image](https://github.com/gustavohsz/PI3-AutoCAD/assets/95059305/841fa143-07a6-4f16-93cb-0968d644ebb7)
+
+Pretende-se futuramente expandir as funcionalidades do plugin, permitindo a leitura de planilhas locais do LibreOffice Calc e planilhas online do Google Drive, a geração de esquemas unifilares em outros softwares de desenho CAD (como GstarCAD e ZWCAD) e também implementar pequenas automações para geração de pranchas e a melhoria contínua do plugin.
+
+## CONCLUSÃO
+
+O emprego deste plugin oferece claramente duas vantagens significativas. Em primeiro lugar, destaca-se a economia de tempo, uma vez que a criação manual de um esquema unifilar, da maneira convencional, pode demandar várias horas, dependendo do tamanho do
+quadro de cargas. A segunda vantagem está relacionada à mitigação de erros na transferência da informação do quadro de cargas para o esquema unifilar. Portanto, pode-se concluir que o presente projeto atingiu resultados satisfatórios.
+
+## REFERÊNCIAS
+
+BILLINGS, C. E. Aviation Automation: The Search
+for a Human-Centered Approach. Mahwah:
+Lawrence Erlbaum Associates, Inc, 1997.
+
+ABNT. NBR 5410 Instalações elétricas de baixa tensão.
+2008. ed. Rio de Janeiro: [s.n.], 2004.
+
+Understand the AutoCAD Object Hierarchy (.NET).
+Disponível em:
+<https://help.autodesk.com/view/OARX/2023/ENU/?guid=
+GUID-7E64FDE7-C818-4566-ADF8-C40D50D91E32>.
+Acesso em: 23 jul. 2023.
+
+SIMONXJX. How to automate Microsoft Excel from
+Microsoft Visual C#.NET - Office. Disponível em:
+<https://learn.microsoft.com/en-us/previousversions/
+office/troubleshoot/office-developer/automateexcel-
+from-visual-c>. Acesso em: 23 jul. 2023.
+
