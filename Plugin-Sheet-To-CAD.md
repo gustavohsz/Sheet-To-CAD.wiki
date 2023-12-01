@@ -40,32 +40,32 @@ Para desenhar no arquivo CAD, foram utilizadas as bibliotecas _**accoremgd**_, _
 
 Para executar o plugin, é necessário executar o comando _**netload**_ dentro do software Autodesk AutoCAD e selecionar a biblioteca do plugin desenvolvido. Na sequência, ainda no software Autodesk AutoCAD, digitar o comando _**exceltoautocad**_ para iniciar sua execução. O usuário é então apresentado a uma tela inicial pra inserir os dados preliminares para poder inserir o desenho, conforme a figura 2 demonstra, indicando o caminho do arquivo, escolher o ponto de inserção e preencher os dados gerais: tensão fase-fase, alimentação e eletroduto da alimentação.
 
-Figura 02 - Formulário inicial
+**Figura 02** - Formulário inicial
 
 ![image](https://github.com/gustavohsz/PI3-AutoCAD/assets/95059305/3f55fb93-06bc-4d4a-ab8d-75e7ff764342)
 
 Caso o usuário tente pular algum passo ou coloque alguma informação tratada como errônea pelo programa, ele será apresentado para uma mensagem de aviso e com o campo incorreto sendo destacado, conforme a figura 3 demonstra.
 
-Figura 03 - Demonstração mensagem de erro.
+**Figura 03** - Demonstração mensagem de erro.
 
 ![image](https://github.com/gustavohsz/PI3-AutoCAD/assets/95059305/44a10466-4520-493b-9a36-04693791a483)
 
 Após preenchido o formulário inicial, o usuário pode inserir o desenho no espaço de modelagem, caso nenhum erro ocorra, o desenho é inserido, conforme 
 demonstra a figura 4.
 
-Figura 04 - Esquema unifilar desenhado pelo plugin
+**Figura 04** - Esquema unifilar desenhado pelo plugin
 
 ![image](https://github.com/gustavohsz/PI3-AutoCAD/assets/95059305/650b9d52-a11f-4b67-898f-179a295a0511)
 
 Na figura 5, é possível observar o esquema unifilar modelo utilizado para esse projeto, contendo todas as indicações e posições de elementos, além de dados técnicos pertinentes de acordo com as informações contidas no quadro de cargas.
 
-Figura 05 - Esquema unifilar modelo.
+**Figura 05** - Esquema unifilar modelo.
 
 ![image](https://github.com/gustavohsz/PI3-AutoCAD/assets/95059305/2a2cbcc4-6b9c-4cab-8bbb-4f1daeccca87)
 
 Além dessas opções, o usuário também conta com algumas opções de personalização disponível, sendo elas, escala, nome das layers, tipo de texto e tamanho da fonte. Para poder configurar o desenho o usuário deve digitar o comando configetc, onde será apresentado a um novo formulário, conforme demonstra a figura 06.
 
-FigurA 06 - Janela de configurações
+**Figura 06** - Janela de configurações
 
 ![image](https://github.com/gustavohsz/PI3-AutoCAD/assets/95059305/841fa143-07a6-4f16-93cb-0968d644ebb7)
 
