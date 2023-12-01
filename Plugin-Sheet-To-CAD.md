@@ -2,7 +2,7 @@ Título: Plugin para AutoCAD: Automação para esquemas de diagramas unifilares 
 
 Aluno(s): Gustavo Henrique Silva Zanetti
 
-Orientador/Colaboração: Prof. Sergio Augusto Bitencourt Petrovcic
+Orientador/Colaboração: Prof. Dr. Sergio Augusto Bitencourt Petrovcic
 
 ## RESUMO
 
