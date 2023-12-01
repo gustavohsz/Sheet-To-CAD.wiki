@@ -76,6 +76,10 @@ Pretende-se futuramente expandir as funcionalidades do plugin, permitindo a leit
 O emprego deste plugin oferece claramente duas vantagens significativas. Em primeiro lugar, destaca-se a economia de tempo, uma vez que a criação manual de um esquema unifilar, da maneira convencional, pode demandar várias horas, dependendo do tamanho do
 quadro de cargas. A segunda vantagem está relacionada à mitigação de erros na transferência da informação do quadro de cargas para o esquema unifilar. Portanto, pode-se concluir que o presente projeto atingiu resultados satisfatórios.
 
+## DEMONSTRAÇÃO
+
+https://ifscedubr-my.sharepoint.com/:v:/g/personal/gustavo_hsz_aluno_ifsc_edu_br/EWeM9GpkJCNNiPKj3uzxABABN2gBzP2zmoazbBdclBihjw?e=f67FOb
+
 ## REFERÊNCIAS
 
 BILLINGS, C. E. Aviation Automation: The Search
