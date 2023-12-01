@@ -1,3 +1,9 @@
+Título: Plugin para AutoCAD: Automação para esquemas de diagramas unifilares com base em um quadro de cargas
+
+Aluno(s): Gustavo Henrique Silva Zanetti
+
+Orientador/Colaboração: Prof. Sergio Augusto Bitencourt Petrovcic
+
 ## RESUMO
 
 O presente trabalho aborda a otimização do processo de elaboração de esquemas unifilares, uma representação simplificada de sistemas elétricos, por meio da implementação de um plugin em softwares do tipo CAD. Em comparação com a abordagem convencional, na qual o projetista inicialmente estabelece as cargas em um quadro específico e, posteriormente, realiza a transcrição manual para um desenho, a integração entre o quadro projetado e o software CAD possibilitou a automação eficiente da representação gráfica do esquema unifilar. Este trabalho visa tornar mais eficientes as tarefas cotidianas em projetos elétricos de instalações prediais e industriais.
